@@ -1,0 +1,14 @@
+integrator  = steep
+nsteps      = 50000
+emtol       = 500.0
+emstep      = 0.01
+
+cutoff-scheme = Verlet
+nstlist     = 10
+rlist       = 1.2
+coulombtype = PME
+rcoulomb    = 1.2
+rvdw        = 1.2
+
+constraints = h-bonds
+pbc         = xyz
