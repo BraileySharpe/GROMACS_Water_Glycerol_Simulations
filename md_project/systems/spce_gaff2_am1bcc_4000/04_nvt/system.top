@@ -1,0 +1,15 @@
+; WG mixture: 4000 SPC/E water + 4000 glycerol (GAFF2/AM1-BCC)
+; Self-contained system topology (uses local oplsaa.ff directory)
+
+#include "oplsaa.ff/forcefield.itp"
+#include "glycerol_ff.itp"
+#include "oplsaa.ff/spce.itp"
+#include "glycerol_mol.itp"
+
+[ system ]
+WG_4000w_4000g_SPCE_GAFF2
+
+[ molecules ]
+; Name     Count
+SOL       4000
+glycerol  4000

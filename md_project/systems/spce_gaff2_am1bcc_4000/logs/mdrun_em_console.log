@@ -1,0 +1,345 @@
+                :-) GROMACS - gmx mdrun, 2026.0-conda_forge (-:
+
+Executable:   /home/bs00201/.conda/envs/gmx/bin.AVX2_256/gmx
+Data prefix:  /home/bs00201/.conda/envs/gmx
+Working dir:  /azdata/proton/bs00201/md_project/systems/spce_gaff2_am1bcc_4000/03_em
+Command line:
+  gmx mdrun -deffnm em
+
+The current CPU can measure timings more accurately than the code in
+gmx mdrun was configured to use. This might affect your simulation
+speed as accurate timings are needed for load-balancing.
+Please consider rebuilding gmx mdrun with the GMX_USE_RDTSCP=ON CMake option.
+Reading file em.tpr, VERSION 2026.0-conda_forge (single precision)
+
+Update groups can not be used for this system because there are three or more consecutively coupled constraints
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 1 GPU task in the 1 rank on this node:
+  PP:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the CPU
+Using 1 MPI thread
+Using 4 OpenMP threads 
+
+
+Steepest Descents:
+   Tolerance (Fmax)   =  5.00000e+02
+   Number of steps    =        50000
+
+Step 11, time 0.011 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000040, max 0.006129 (between atoms 21217 and 21225)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  29996  30004   37.9    0.0972   0.0972      0.0972
+
+Step 12, time 0.012 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000419, max 0.067564 (between atoms 13359 and 13365)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  13359  13365   90.0    0.0973   0.1038      0.0972
+  13952  13960   33.6    0.0972   0.0972      0.0972
+  14017  14023   44.6    0.0972   0.0973      0.0972
+  21217  21225   30.6    0.1090   0.1101      0.1097
+  21706  21713   50.3    0.0972   0.0973      0.0972
+  25206  25213   33.0    0.0973   0.0972      0.0972
+  25348  25356   30.5    0.0973   0.0972      0.0972
+  26253  26259   32.3    0.0973   0.0972      0.0972
+  27306  27313   46.8    0.0973   0.0973      0.0972
+  27723  27729   32.6    0.0973   0.0972      0.0972
+  30121  30129   31.7    0.1097   0.1091      0.1097
+  30122  30130   52.1    0.0972   0.0972      0.0972
+  33900  33907   49.7    0.0973   0.0973      0.0972
+  34742  34750   31.9    0.0972   0.0973      0.0972
+  36730  36738   44.0    0.0972   0.0972      0.0972
+  37976  37984   34.7    0.0972   0.0972      0.0972
+  39052  39059   32.0    0.0972   0.0973      0.0972
+  42148  42156   31.3    0.0972   0.0972      0.0972
+  45396  45404   37.0    0.0973   0.0973      0.0972
+  49370  49377   41.2    0.0972   0.0973      0.0972
+  53291  53298   32.8    0.1097   0.1107      0.1097
+  55224  55232   35.3    0.0973   0.0972      0.0972
+  55754  55761   33.7    0.0972   0.0973      0.0972
+  58190  58197   33.2    0.0973   0.0972      0.0972
+  65915  65921   46.1    0.0973   0.0973      0.0972
+
+step 12: One or more water molecules can not be settled.
+Check for bad contacts and/or reduce the timestep if appropriate.
+Wrote pdb files with previous and current coordinates
+
+Step 13, time 0.013 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000021, max 0.001671 (between atoms 21217 and 21224)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  13359  13365   32.3    0.0973   0.0972      0.0972
+
+Step 15, time 0.015 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000069, max 0.007622 (between atoms 30121 and 30128)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  30121  30128   31.3    0.1100   0.1105      0.1097
+  30121  30129   33.6    0.1107   0.1104      0.1097
+
+Step 16, time 0.016 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000342, max 0.040338 (between atoms 30121 and 30129)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  13360  13366   32.0    0.1102   0.1103      0.1097
+  13360  13367   30.6    0.1101   0.1111      0.1097
+  13489  13496   32.2    0.1098   0.1104      0.1097
+  13489  13497   33.4    0.1097   0.1108      0.1097
+  21706  21713   31.7    0.0973   0.0972      0.0972
+  30121  30128   42.5    0.1105   0.1133      0.1097
+  30121  30129   40.0    0.1104   0.1141      0.1097
+  30122  30130   33.2    0.0972   0.0972      0.0972
+  33899  33906   30.0    0.1097   0.1097      0.1097
+  36730  36738   32.7    0.0973   0.0972      0.0972
+  62934  62941   30.9    0.1097   0.1106      0.1097
+  62935  62942   40.1    0.1097   0.1097      0.1097
+
+Step 20, time 0.02 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000039, max 0.002712 (between atoms 51569 and 51577)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21706  21713   38.5    0.0973   0.0973      0.0972
+  40242  40249   31.1    0.0973   0.0973      0.0972
+  51570  51578   33.3    0.0973   0.0972      0.0972
+  62935  62942   34.2    0.1097   0.1097      0.1097
+
+Step 21, time 0.021 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000039, max 0.002554 (between atoms 62934 and 62940)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21706  21713   44.2    0.0973   0.0972      0.0972
+  40242  40249   34.6    0.0973   0.0972      0.0972
+  51570  51578   45.6    0.0972   0.0972      0.0972
+
+Step 22, time 0.022 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000096, max 0.013104 (between atoms 51569 and 51577)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21705  21712   39.3    0.1097   0.1097      0.1097
+  21706  21713   70.3    0.0972   0.0973      0.0972
+  40241  40248   31.2    0.1097   0.1097      0.1097
+  40242  40249   73.3    0.0972   0.0973      0.0972
+  48655  48662   32.9    0.1097   0.1097      0.1097
+  51570  51578   60.6    0.0972   0.0972      0.0972
+
+Step 25, time 0.025 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000076, max 0.010091 (between atoms 21707 and 21715)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21705  21712   34.4    0.1097   0.1097      0.1097
+  21706  21713   34.8    0.0972   0.0973      0.0972
+
+Step 26, time 0.026 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000112, max 0.013836 (between atoms 21707 and 21714)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21705  21712   42.2    0.1097   0.1097      0.1097
+  21706  21713   52.0    0.0973   0.0972      0.0972
+  21707  21714   31.8    0.1106   0.1112      0.1097
+  21707  21715   35.0    0.1108   0.1110      0.1097
+  40242  40249   31.5    0.0973   0.0972      0.0972
+  48655  48662   33.1    0.1097   0.1097      0.1097
+  62935  62942   30.4    0.1097   0.1097      0.1097
+
+Step 27, time 0.027 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000296, max 0.035646 (between atoms 21707 and 21715)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21705  21712   49.2    0.1097   0.1097      0.1097
+  21706  21713   90.0    0.0972   0.0994      0.0972
+  21707  21714   38.9    0.1112   0.1131      0.1097
+  21707  21715   41.3    0.1110   0.1136      0.1097
+  32108  32115   36.7    0.0972   0.0973      0.0972
+  40242  40249   32.8    0.0972   0.0972      0.0972
+  48655  48662   37.0    0.1097   0.1097      0.1097
+  62935  62942   33.0    0.1097   0.1097      0.1097
+
+Step 28, time 0.028 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000029, max 0.003918 (between atoms 21707 and 21715)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  21706  21713   30.7    0.0972   0.0973      0.0972
+
+Step 29, time 0.029 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000034, max 0.002646 (between atoms 62934 and 62940)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32107  32114   32.6    0.1097   0.1097      0.1097
+
+Step 34, time 0.034 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000048, max 0.003846 (between atoms 62934 and 62940)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  62935  62942   31.1    0.1097   0.1097      0.1097
+
+Step 38, time 0.038 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000026, max 0.003313 (between atoms 64040 and 64046)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32108  32115   31.8    0.0973   0.0973      0.0972
+
+Step 39, time 0.039 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000025, max 0.003893 (between atoms 64040 and 64047)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32108  32115   35.9    0.0973   0.0972      0.0972
+
+Step 40, time 0.04 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000102, max 0.013036 (between atoms 64040 and 64046)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32108  32115   52.6    0.0972   0.0973      0.0972
+  64040  64046   34.3    0.1099   0.1111      0.1097
+
+Step 41, time 0.041 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000135, max 0.023162 (between atoms 64040 and 64047)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32108  32115   52.5    0.0973   0.0973      0.0972
+  64040  64046   43.5    0.1111   0.1104      0.1097
+  64040  64047   41.1    0.1111   0.1122      0.1097
+
+Step 42, time 0.042 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.001376, max 0.206096 (between atoms 64040 and 64047)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  32108  32115   56.7    0.0973   0.0972      0.0972
+  64040  64046   84.8    0.1104   0.1244      0.1097
+  64040  64047   68.3    0.1122   0.1323      0.1097
+
+Step 44, time 0.044 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000109, max 0.016100 (between atoms 64040 and 64046)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  64039  64045   31.3    0.0973   0.0973      0.0972
+  64040  64046   35.7    0.1110   0.1115      0.1097
+  64040  64047   34.5    0.1110   0.1109      0.1097
+
+Step 45, time 0.045 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000356, max 0.043517 (between atoms 64040 and 64047)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  49719  49726   30.5    0.1097   0.1097      0.1097
+  49721  49728   31.7    0.1098   0.1108      0.1097
+  49721  49729   32.9    0.1098   0.1109      0.1097
+  64039  64045   36.3    0.0973   0.0972      0.0972
+  64040  64046   44.1    0.1115   0.1144      0.1097
+  64040  64047   42.2    0.1109   0.1145      0.1097
+
+Step 53, time 0.053 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000095, max 0.011074 (between atoms 49721 and 49729)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  49721  49728   30.3    0.1102   0.1109      0.1097
+  49721  49729   31.4    0.1102   0.1109      0.1097
+
+Step 54, time 0.054 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000197, max 0.021919 (between atoms 49721 and 49728)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  15727  15734   33.3    0.1097   0.1097      0.1097
+  15783  15790   30.6    0.1097   0.1097      0.1097
+  49719  49726   34.7    0.1097   0.1097      0.1097
+  49721  49728   37.2    0.1109   0.1121      0.1097
+  49721  49729   37.9    0.1109   0.1120      0.1097
+
+Step 55, time 0.055 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000428, max 0.048561 (between atoms 49721 and 49729)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  15727  15734   39.7    0.1097   0.1097      0.1097
+  15729  15736   32.5    0.1103   0.1110      0.1097
+  15729  15737   32.9    0.1104   0.1108      0.1097
+  15783  15790   41.2    0.1097   0.1097      0.1097
+  15785  15792   36.3    0.1107   0.1117      0.1097
+  15785  15793   38.0    0.1107   0.1121      0.1097
+  49719  49726   47.0    0.1097   0.1097      0.1097
+  49721  49728   45.8    0.1121   0.1149      0.1097
+  49721  49729   47.9    0.1120   0.1150      0.1097
+  49722  49730   30.2    0.0973   0.0973      0.0972
+
+Step 58, time 0.058 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000056, max 0.005649 (between atoms 49721 and 49729)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  49719  49726   32.1    0.1097   0.1097      0.1097
+
+Step 59, time 0.059 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000127, max 0.014526 (between atoms 49721 and 49728)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  15783  15790   34.2    0.1097   0.1097      0.1097
+  15785  15792   31.0    0.1101   0.1106      0.1097
+  15785  15793   31.5    0.1101   0.1104      0.1097
+  49719  49726   38.3    0.1097   0.1097      0.1097
+  49721  49728   36.9    0.1103   0.1113      0.1097
+  49721  49729   37.7    0.1103   0.1111      0.1097
+
+Step 63, time 0.063 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000124, max 0.013801 (between atoms 49721 and 49729)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  49719  49726   31.7    0.1097   0.1097      0.1097
+  49721  49728   32.8    0.1104   0.1112      0.1097
+  49721  49729   34.0    0.1104   0.1112      0.1097
+
+Step 73, time 0.073 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000184, max 0.018808 (between atoms 49721 and 49729)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  15783  15790   32.3    0.1097   0.1097      0.1097
+  15785  15793   30.2    0.1101   0.1107      0.1097
+  49719  49726   34.7    0.1097   0.1097      0.1097
+  49721  49728   35.6    0.1107   0.1117      0.1097
+  49721  49729   37.0    0.1107   0.1118      0.1097
+  62515  62522   35.0    0.1097   0.1097      0.1097
+
+Step 111, time 0.111 (ps)  LINCS WARNING
+relative constraint deviation after LINCS:
+rms 0.000099, max 0.011816 (between atoms 62517 and 62524)
+bonds that rotated more than 30 degrees:
+ atom 1 atom 2  angle  previous, current, constraint length
+  43727  43734   31.6    0.1097   0.1097      0.1097
+  62517  62524   31.6    0.1103   0.1110      0.1097
+  62517  62525   31.8    0.1103   0.1109      0.1097
+
+writing lowest energy coordinates.
+
+Steepest Descents converged to Fmax < 500 in 1129 steps
+Potential Energy  = -4.6237884e+05
+Maximum force     =  4.1367184e+02 on atom 37427
+Norm of force     =  1.5064941e+01
+
+GROMACS reminds you: "Yeah, uh uh, Neil's Head !" (Neil)
+

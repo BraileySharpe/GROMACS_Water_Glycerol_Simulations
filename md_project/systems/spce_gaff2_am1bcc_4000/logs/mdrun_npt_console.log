@@ -1,0 +1,40 @@
+                :-) GROMACS - gmx mdrun, 2026.0-conda_forge (-:
+
+Executable:   /home/bs00201/.conda/envs/gmx/bin.AVX2_256/gmx
+Data prefix:  /home/bs00201/.conda/envs/gmx
+Working dir:  /azdata/proton/bs00201/md_project/systems/spce_gaff2_am1bcc_4000/05_npt
+Command line:
+  gmx mdrun -deffnm npt
+
+The current CPU can measure timings more accurately than the code in
+gmx mdrun was configured to use. This might affect your simulation
+speed as accurate timings are needed for load-balancing.
+Please consider rebuilding gmx mdrun with the GMX_USE_RDTSCP=ON CMake option.
+Reading file npt.tpr, VERSION 2026.0-conda_forge (single precision)
+Changing nstlist from 10 to 100, rlist from 1.2 to 1.264
+
+
+Update groups can not be used for this system because there are three or more consecutively coupled constraints
+
+1 GPU selected for this run.
+Mapping of GPU IDs to the 2 GPU tasks in the 1 rank on this node:
+  PP:0,PME:0
+PP tasks will do non-perturbed short-ranged interactions on the GPU
+PP task will update and constrain coordinates on the GPU
+PME tasks will do all aspects on the GPU
+Using 1 MPI thread
+Using 4 OpenMP threads 
+
+starting mdrun 'WG_4000w_4000g_SPCE_GAFF2'
+1000000 steps,   1000.0 ps.
+
+Writing final coordinates.
+
+               Core t (s)   Wall t (s)        (%)
+       Time:     8743.869     2186.547      399.9
+                         36:26
+                 (ns/day)    (hour/ns)    (ms/step)  (Matom*steps/s) 
+Performance:       39.514        0.607        2.187           31.099 
+
+GROMACS reminds you: "Throughout my academic career, I'd given some pretty good talks. But being considered the best speaker in the computer science department is like being known as the tallest of the Seven Dwarfs." (Randy Pausch)
+
