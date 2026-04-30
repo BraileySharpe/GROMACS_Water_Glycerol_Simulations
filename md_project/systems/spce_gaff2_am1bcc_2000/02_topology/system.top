@@ -1,0 +1,15 @@
+; WG mixture: 2000 SPC/E water + 2000 glycerol (GAFF2/AM1-BCC)
+; Self-contained system topology (uses local oplsaa.ff directory)
+
+#include "oplsaa.ff/forcefield.itp"
+#include "glycerol_ff.itp"
+#include "oplsaa.ff/spce.itp"
+#include "glycerol_mol.itp"
+
+[ system ]
+WG_2000w_2000g_SPCE_GAFF2
+
+[ molecules ]
+; Name     Count
+SOL       2000
+glycerol  2000

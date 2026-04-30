@@ -1,0 +1,14 @@
+tolerance 2.0
+filetype pdb
+output packed.pdb
+
+# 7.0 nm = 70 Angstrom
+structure water_spce.pdb
+  number 2000
+  inside box 0. 0. 0. 70. 70. 70.
+end structure
+
+structure glycerol_template.pdb
+  number 2000
+  inside box 0. 0. 0. 70. 70. 70.
+end structure
