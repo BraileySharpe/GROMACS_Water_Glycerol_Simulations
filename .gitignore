@@ -3,3 +3,8 @@
 
 # Ignore any folder named oplsaa.ff (anywhere in repo)
 oplsaa.ff/
+
+# Backup files created by editors / GROMACS
+#filename#
+*#*
+#*#
