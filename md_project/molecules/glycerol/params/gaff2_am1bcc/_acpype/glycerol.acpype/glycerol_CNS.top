@@ -1,0 +1,104 @@
+Remarks glycerol_CNS.top created by acpype (v: 2023.10.27) on Tue Jan  6 22:37:37 2026
+
+set echo=false end
+
+autogenerate angles=True dihedrals=True end
+
+{ atomType  mass }
+MASS oh_     16.000
+MASS c3_     12.010
+MASS ho_      1.008
+MASS h1_      1.008
+
+RESIdue UNL
+
+GROUP
+
+{ atomName  atomType  Charge }
+ATOM O     TYPE= oh_   CHARGE=  -0.6018 END
+ATOM C     TYPE= c3_   CHARGE=   0.0994 END
+ATOM C1    TYPE= c3_   CHARGE=   0.1021 END
+ATOM O1    TYPE= oh_   CHARGE=  -0.5988 END
+ATOM C2    TYPE= c3_   CHARGE=   0.0994 END
+ATOM O2    TYPE= oh_   CHARGE=  -0.6018 END
+ATOM H     TYPE= ho_   CHARGE=   0.4075 END
+ATOM H1    TYPE= h1_   CHARGE=   0.0462 END
+ATOM H2    TYPE= h1_   CHARGE=   0.0462 END
+ATOM H3    TYPE= h1_   CHARGE=   0.0907 END
+ATOM H4    TYPE= ho_   CHARGE=   0.4110 END
+ATOM H5    TYPE= h1_   CHARGE=   0.0462 END
+ATOM H6    TYPE= h1_   CHARGE=   0.0462 END
+ATOM H7    TYPE= ho_   CHARGE=   0.4075 END
+
+{ Bonds: atomName1  atomName2 }
+BOND O     H    
+BOND C     H1   
+BOND C     H2   
+BOND C1    H3   
+BOND O1    H4   
+BOND C2    H5   
+BOND C2    H6   
+BOND O2    H7   
+BOND O     C    
+BOND C     C1   
+BOND C1    O1   
+BOND C1    C2   
+BOND C2    O2   
+
+{ Angles: atomName1 atomName2 atomName3}
+ANGLe O     C     H1   
+ANGLe O     C     H2   
+ANGLe C     O     H    
+ANGLe C     C1    H3   
+ANGLe C1    C     H1   
+ANGLe C1    C     H2   
+ANGLe C1    O1    H4   
+ANGLe C1    C2    H5   
+ANGLe C1    C2    H6   
+ANGLe O1    C1    H3   
+ANGLe C2    C1    H3   
+ANGLe C2    O2    H7   
+ANGLe O2    C2    H5   
+ANGLe O2    C2    H6   
+ANGLe H1    C     H2   
+ANGLe H5    C2    H6   
+ANGLe O     C     C1   
+ANGLe C     C1    O1   
+ANGLe C     C1    C2   
+ANGLe C1    C2    O2   
+ANGLe O1    C1    C2   
+
+{ Proper Dihedrals: name1 name2 name3 name4 }
+DIHEdral O     C     C1    H3   
+DIHEdral C     C1    O1    H4   
+DIHEdral C     C1    C2    H5   
+DIHEdral C     C1    C2    H6   
+DIHEdral H     O     C     C1   
+DIHEdral C1    C2    O2    H7   
+DIHEdral O1    C1    C     H1   
+DIHEdral O1    C1    C     H2   
+DIHEdral O1    C1    C2    H5   
+DIHEdral O1    C1    C2    H6   
+DIHEdral C2    C1    C     H1   
+DIHEdral C2    C1    C     H2   
+DIHEdral C2    C1    O1    H4   
+DIHEdral O2    C2    C1    H3   
+DIHEdral H     O     C     H1   
+DIHEdral H     O     C     H2   
+DIHEdral H1    C     C1    H3   
+DIHEdral H2    C     C1    H3   
+DIHEdral H3    C1    O1    H4   
+DIHEdral H3    C1    C2    H5   
+DIHEdral H3    C1    C2    H6   
+DIHEdral H5    C2    O2    H7   
+DIHEdral H6    C2    O2    H7   
+DIHEdral O     C     C1    O1   
+DIHEdral O     C     C1    C2   
+DIHEdral C     C1    C2    O2   
+DIHEdral O1    C1    C2    O2   
+
+{ Improper Dihedrals: aName1 aName2 aName3 aName4 }
+
+END {RESIdue UNL}
+
+set echo=true end

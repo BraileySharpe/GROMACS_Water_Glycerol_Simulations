@@ -1,0 +1,19 @@
+; glycerol_GMX_OPLS.top created by acpype (v: 2023.10.27) on Tue Jan  6 22:37:37 2026
+
+; Include forcefield parameters
+#include "ffoplsaa.itp"
+
+; Include glycerol_GMX.itp topology
+#include "glycerol_GMX.itp"
+
+; Ligand position restraints
+#ifdef POSRES_LIG
+#include "posre_glycerol.itp"
+#endif
+
+[ system ]
+ glycerol
+
+[ molecules ]
+; Compound        nmols
+ glycerol         1     
