@@ -1,0 +1,42 @@
+; NVT equilibration at 195 K (mixture: 1000 water + 1000 glycerol)
+
+integrator  = md
+dt          = 0.001
+nsteps      = 1000000
+
+; Neighbor searching / cutoffs
+cutoff-scheme = Verlet
+nstlist     = 10
+rlist       = 1.2
+coulombtype = PME
+rcoulomb    = 1.2
+rvdw        = 1.2
+
+; Constraints (2 fs timestep support)
+constraints = h-bonds
+constraint-algorithm = lincs
+lincs_iter  = 1
+lincs_order = 4
+
+; Temperature coupling
+tcoupl      = v-rescale
+tc-grps     = System
+tau_t       = 1.0
+ref_t       = 195
+
+; Pressure coupling OFF
+pcoupl      = no
+
+; Velocity generation (start dynamics)
+gen_vel     = yes
+gen_temp    = 195
+gen_seed    = -1
+
+; Output control
+nstxout            = 1000
+nstvout            = 1000
+nstfout            = 1000
+nstenergy          = 1000
+nstlog             = 1000
+
+pbc         = xyz

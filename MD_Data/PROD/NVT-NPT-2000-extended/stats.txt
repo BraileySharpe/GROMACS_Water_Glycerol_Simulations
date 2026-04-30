@@ -1,0 +1,124 @@
+=== Simulation Statistics Report ===
+NVT-NPT-PROD-2000-extended
+
+===== TEMPERATURE.PY =====
+
+--- NVT Stats ---
+Mean Temperature: 195.067 K
+Min Temperature:  184.842 K
+Max Temperature:  200.344 K
+Std Deviation:    1.097 K
+
+--- NPT Stats ---
+Mean Temperature: 195.016 K
+Min Temperature:  191.129 K
+Max Temperature:  199.063 K
+Std Deviation:    0.974 K
+
+--- PROD Stats ---
+Mean Temperature: 194.981 K
+Min Temperature:  191.372 K
+Max Temperature:  198.249 K
+Std Deviation:    0.952 K
+
+--- FULL RUN Stats ---
+Mean Temperature: 195.016 K
+Min Temperature:  184.842 K
+Max Temperature:  200.344 K
+Std Deviation:    0.975 K
+
+Plot saved to: C:\Users\bs00201\Desktop\MD_Data\PROD\NVT-NPT-2000-extended\images\temperature_full_timeline.png
+
+
+===== DENSITY.PY =====
+
+--- NPT Stats ---
+Mean Density: 1234.69508
+Min Density:  1066.12805
+Max Density:  1247.10596
+Std Deviation:9.07533
+
+--- PROD Stats ---
+Mean Density: 1240.87502
+Min Density:  1235.26453
+Max Density:  1247.11743
+Std Deviation:1.71722
+
+--- FULL RUN Stats ---
+Mean Density: 1234.84552
+Min Density:  1066.12805
+Max Density:  1247.11743
+Std Deviation:9.01862
+
+Plot saved to: C:\Users\bs00201\Desktop\MD_Data\PROD\NVT-NPT-2000-extended\images\density_full_timeline.png
+
+
+===== PRESSURE.PY =====
+
+--- NPT Stats ---
+Mean Pressure:  1.22937
+Min Pressure:   -1978.09766
+Max Pressure:   1850.21680
+Std Deviation:  207.89296
+
+--- PROD Stats ---
+Mean Pressure:  1.89134
+Min Pressure:   -721.55389
+Max Pressure:   685.07929
+Std Deviation:  205.67586
+
+--- FULL RUN Stats ---
+Mean Pressure:  1.24549
+Min Pressure:   -1978.09766
+Max Pressure:   1850.21680
+Std Deviation:  207.83929
+
+Plot saved to: C:\Users\bs00201\Desktop\MD_Data\PROD\NVT-NPT-2000-extended\images\pressure_full_timeline.png
+
+
+===== ETOT.PY =====
+
+--- NPT Stats ---
+Mean Total Energy: -199349.96542
+Min Total Energy:  -208679.64062
+Max Total Energy:  -168807.62500
+Std Deviation:     7126.78171
+
+--- PROD Stats ---
+Mean Total Energy: -207143.60040
+Min Total Energy:  -208550.98438
+Max Total Energy:  -205704.65625
+Std Deviation:     472.55545
+
+--- FULL RUN Stats ---
+Mean Total Energy: -199539.68639
+Min Total Energy:  -208679.64062
+Max Total Energy:  -168807.62500
+Std Deviation:     7141.61511
+
+Plot saved to: C:\Users\bs00201\Desktop\MD_Data\PROD\NVT-NPT-2000-extended\images\total_energy_full_timeline.png
+
+
+===== VOLUME.PY =====
+
+--- NPT Stats ---
+Mean Volume: 296.18835
+Min Volume:  293.22443
+Max Volume:  343.00000
+Std Dev:     2.24755
+
+--- PROD Stats ---
+Mean Volume: 294.69738
+Min Volume:  293.22171
+Max Volume:  296.03531
+Std Dev:     0.40784
+
+--- FULL RUN Stats ---
+Mean Volume: 296.15206
+Min Volume:  293.22171
+Max Volume:  343.00000
+Std Dev:     2.23279
+
+Plot saved to: C:\Users\bs00201\Desktop\MD_Data\PROD\NVT-NPT-2000-extended\images\volume_full_timeline.png
+
+

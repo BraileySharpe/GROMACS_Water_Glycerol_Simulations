@@ -1,0 +1,47 @@
+; NPT equilibration at 195 K, 1 atm
+
+integrator  = md
+dt          = 0.001
+nsteps      = 1000000
+continuation = yes        
+
+; Neighbor searching / cutoffs
+cutoff-scheme = Verlet
+nstlist     = 10
+rlist       = 1.2
+coulombtype = PME
+rcoulomb    = 1.2
+rvdw        = 1.2
+DispCorr    = EnerPres
+
+; Constraints
+constraints = h-bonds
+constraint-algorithm = lincs
+lincs_iter  = 1
+lincs_order = 4
+
+; Temperature coupling
+tcoupl      = v-rescale
+tc-grps     = System
+tau_t       = 1.0
+ref_t       = 195
+
+; Pressure coupling ON (isotropic)
+pcoupl      = Parrinello-Rahman
+pcoupltype  = isotropic
+nstpcouple  = 10
+tau_p       = 10.0
+ref_p       = 1.0
+compressibility = 4.5e-5
+
+; Continue from NVT velocities
+gen_vel     = no
+
+; Output control
+nstxout	    = 1000
+nstvout     = 1000
+nstfout     = 1000
+nstenergy   = 1000
+nstlog      = 1000
+
+pbc         = xyz
