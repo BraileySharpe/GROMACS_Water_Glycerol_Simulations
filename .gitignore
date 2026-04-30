@@ -1,0 +1,5 @@
+# Ignore all .trr files (anywhere in repo)
+*.trr
+
+# Ignore any folder named oplsaa.ff (anywhere in repo)
+oplsaa.ff/
